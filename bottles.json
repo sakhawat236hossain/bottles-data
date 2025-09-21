@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "color": "Blue",
+    "price": 20,
+    "isReusable": false,
+    "weight": "200g",
+    "usageDuration": "Single use",
+    "canHoldHot": false,
+    "canHoldCold": true,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/Aquafina-Bottle.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Klean Kanteen",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "color": "Silver",
+    "price": 1200,
+    "isReusable": true,
+    "weight": "350g",
+    "usageDuration": "5+ years",
+    "canHoldHot": true,
+    "canHoldCold": true,
+    "img": "https://m.media-amazon.com/images/I/61hJ5p0iPQL._AC_SL1500_.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Tupperware",
+    "capacity": "1L",
+    "material": "Plastic",
+    "color": "Green",
+    "price": 250,
+    "isReusable": true,
+    "weight": "250g",
+    "usageDuration": "2-3 years",
+    "canHoldHot": false,
+    "canHoldCold": true,
+    "img": "https://m.media-amazon.com/images/I/71aY2XlQZyL._AC_SL1500_.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Nalgene",
+    "capacity": "1.5L",
+    "material": "Tritan",
+    "color": "Transparent",
+    "price": 800,
+    "isReusable": true,
+    "weight": "300g",
+    "usageDuration": "5+ years",
+    "canHoldHot": true,
+    "canHoldCold": true,
+    "img": "https://m.media-amazon.com/images/I/71nR0AiUGhL._AC_SL1500_.jpg"
+  }
+]
